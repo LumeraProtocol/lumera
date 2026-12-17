@@ -27,3 +27,4 @@ Oldest first. Releases up to v1.20.3 were copied from the previous repository.
 - v1.20.1-hotfix (released 2026-07-14)
 - v1.20.3 (released 2026-08-23)
 - v1.23.0 (2026-11-09)
+- v1.23.0-hotfix.1 (2026-12-17)
